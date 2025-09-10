@@ -6,7 +6,7 @@ test("L'evidence page test", async ({ page }) => {
   //verifier titre du site
     await expect(page).toHaveTitle(/Spécialiste de la Pierre Naturelle/);
 
-    //attendre le site bien charger
+    //attendre le site bien chargé
     await page.waitForLoadState('networkidle');
     //verifier logo
     await expect(page.locator('xpath=/html/body/div[1]/div[2]/div[1]/div/div/a/img')).toBeVisible();
