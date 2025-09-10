@@ -9,6 +9,7 @@ test('homepage event', async ({ page }) => {
     if (await cookieAccept.isVisible()) {
         await cookieAccept.click();
     }
+    
 
     //verifier le titre de la page
     await expect(page).toHaveTitle(/Homepage Event | Beachcomber/);

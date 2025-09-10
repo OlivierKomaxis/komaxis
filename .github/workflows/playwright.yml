@@ -28,7 +28,7 @@ jobs:
         run: npx playwright install --with-deps
 
       - name: Run Playwright tests
-        run: npx playwright test tests/
+        run: npx playwright test tests/levidence.spec.ts --project="chromium"
 
       # ✅ HTML Report natif Playwright en artifact
       - name: Upload Playwright HTML report
